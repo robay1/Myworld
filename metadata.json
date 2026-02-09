@@ -1,0 +1,6 @@
+
+{
+  "name": "My World",
+  "description": "A personal, Twitter-inspired social media space designed for mental relaxation and self-expression. Users can customize their app name, post their thoughts, and receive supportive AI insights.",
+  "requestFramePermissions": ["camera"]
+}
